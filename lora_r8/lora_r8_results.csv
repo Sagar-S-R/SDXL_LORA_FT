@@ -1,0 +1,31 @@
+id,category,prompt,path,clip_score
+tech_01,tech,"minimalist technology company logo, geometric hexagon shape, electric blue and white, flat vector design, clean lines, professional",/kaggle/working/lora_outputs_r8/eval_images/tech_01.png,23.682741165161133
+tech_02,tech,"AI startup logo, abstract neural network icon, dark navy and cyan, simple modern design, scalable vector art",/kaggle/working/lora_outputs_r8/eval_images/tech_02.png,29.44660758972168
+tech_03,tech,"software company logo, infinite loop symbol, purple gradient icon, flat design, silicon valley aesthetic",/kaggle/working/lora_outputs_r8/eval_images/tech_03.png,30.81125831604004
+tech_04,tech,"cybersecurity firm logo, shield with circuit pattern, black and green, minimal flat icon, corporate identity",/kaggle/working/lora_outputs_r8/eval_images/tech_04.png,33.35313034057617
+tech_05,tech,"cloud computing logo, stylized cloud shape, white and sky blue, simple bold design, SaaS company",/kaggle/working/lora_outputs_r8/eval_images/tech_05.png,30.749488830566406
+tech_06,tech,"robotics company logo, geometric robot head silhouette, orange and charcoal, flat minimal icon",/kaggle/working/lora_outputs_r8/eval_images/tech_06.png,30.795305252075195
+food_01,food,"organic food brand logo, leaf and fork icon, earthy green and brown, flat minimalist design, natural aesthetic",/kaggle/working/lora_outputs_r8/eval_images/food_01.png,34.9793701171875
+food_02,food,"coffee shop logo, simple coffee cup with steam, warm brown and cream, clean vector icon, artisan brand",/kaggle/working/lora_outputs_r8/eval_images/food_02.png,31.003103256225586
+food_03,food,"fast food restaurant logo, bold hamburger icon, red and yellow, simple flat design, high contrast",/kaggle/working/lora_outputs_r8/eval_images/food_03.png,28.53863525390625
+food_04,food,"healthy smoothie brand logo, fruit drop icon, vibrant coral and green, playful flat design, wellness brand",/kaggle/working/lora_outputs_r8/eval_images/food_04.png,32.36199188232422
+food_05,food,"bakery logo, wheat stalk icon, golden yellow and white, minimal flat vector, artisan feel",/kaggle/working/lora_outputs_r8/eval_images/food_05.png,35.7792854309082
+food_06,food,"vegan restaurant logo, plant sprout icon, sage green and off-white, clean minimalist design",/kaggle/working/lora_outputs_r8/eval_images/food_06.png,35.36305618286133
+sport_01,sport,"sports team logo, dynamic lightning bolt, bold red and black, flat vector design, aggressive energy",/kaggle/working/lora_outputs_r8/eval_images/sport_01.png,28.08428382873535
+sport_02,sport,"fitness gym logo, strong mountain peak icon, charcoal and electric orange, minimal flat design",/kaggle/working/lora_outputs_r8/eval_images/sport_02.png,42.01099395751953
+sport_03,sport,"running club logo, stylized running figure, navy and neon yellow, clean geometric design, athletic brand",/kaggle/working/lora_outputs_r8/eval_images/sport_03.png,39.301414489746094
+sport_04,sport,"cycling team logo, abstract wheel and speed lines, dark teal and silver, flat minimal sports icon",/kaggle/working/lora_outputs_r8/eval_images/sport_04.png,36.710784912109375
+sport_05,sport,"swimming club logo, wave motion icon, deep blue and white, simple clean vector, aquatic aesthetic",/kaggle/working/lora_outputs_r8/eval_images/sport_05.png,31.200153350830078
+sport_06,sport,"yoga studio logo, lotus flower icon, soft purple and gold, minimal flat design, wellness brand",/kaggle/working/lora_outputs_r8/eval_images/sport_06.png,36.11320495605469
+finance_01,finance,"fintech startup logo, upward arrow graph icon, deep green and white, clean minimal flat design, trust and growth",/kaggle/working/lora_outputs_r8/eval_images/finance_01.png,32.05587387084961
+finance_02,finance,"investment firm logo, bold geometric diamond, navy blue and gold, professional flat vector, premium brand",/kaggle/working/lora_outputs_r8/eval_images/finance_02.png,33.14732360839844
+finance_03,finance,"cryptocurrency exchange logo, abstract coin icon with circuit lines, dark and electric blue, minimal flat design",/kaggle/working/lora_outputs_r8/eval_images/finance_03.png,26.949947357177734
+finance_04,finance,"insurance company logo, simple umbrella shield hybrid, teal and white, clean corporate flat design",/kaggle/working/lora_outputs_r8/eval_images/finance_04.png,30.88132095336914
+finance_05,finance,"banking app logo, stylized piggy bank icon, purple and white, friendly minimal flat vector",/kaggle/working/lora_outputs_r8/eval_images/finance_05.png,34.060848236083984
+finance_06,finance,"accounting firm logo, balanced scale icon, dark navy and silver, professional minimal flat design",/kaggle/working/lora_outputs_r8/eval_images/finance_06.png,25.337648391723633
+creative_01,creative,"design agency logo, abstract paint brush stroke, black and vibrant magenta, minimal flat vector design",/kaggle/working/lora_outputs_r8/eval_images/creative_01.png,30.532730102539062
+creative_02,creative,"music studio logo, sound wave icon, dark background and electric purple, clean flat design, modern aesthetic",/kaggle/working/lora_outputs_r8/eval_images/creative_02.png,34.17569351196289
+creative_03,creative,"photography brand logo, aperture iris icon, black and gold, minimal geometric flat design",/kaggle/working/lora_outputs_r8/eval_images/creative_03.png,21.136247634887695
+creative_04,creative,"film production logo, abstract film reel, black and red, bold minimal flat design, cinematic aesthetic",/kaggle/working/lora_outputs_r8/eval_images/creative_04.png,27.909671783447266
+creative_05,creative,"architecture firm logo, geometric building silhouette, charcoal and white, clean minimal flat vector",/kaggle/working/lora_outputs_r8/eval_images/creative_05.png,28.738805770874023
+creative_06,creative,"fashion brand logo, abstract stylized letter, black and rose gold, luxury minimal flat design",/kaggle/working/lora_outputs_r8/eval_images/creative_06.png,26.618988037109375

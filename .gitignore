@@ -1,0 +1,13 @@
+﻿# Ignore all zip files
+*.zip
+
+# Ignore heavy model weights and images
+lora_*/lora_best/
+lora_*/lora_final/
+lora_*/eval_images/
+
+# Ignore all images EXCEPT training_curves.png
+*.png
+*.jpg
+*.jpeg
+!training_curves.png
